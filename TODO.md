@@ -1,0 +1,7 @@
+- Rebootless killall kernel code
+- Rewrite kill script to support "initrd kill on boot"
+- more secure erase method for RAID or SSD
+- more effective way for "anti-recover"
+- Support encrypt filesystem
+- A fancy box blueprint for 3D printing
+- watchdog to make sure the box is still alive
